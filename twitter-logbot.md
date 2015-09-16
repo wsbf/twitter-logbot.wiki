@@ -56,3 +56,6 @@ We should be able to complete this whole project in about 10 lines of code!  Thi
 -    Figure out how authentication will work.
 -    Get the username & password for WSBF twitter account
 -    Provide success function. For now, we can just toggle a Twitter icon’s visibility.  					
+
+*PROJECT PAUSED SEPT 15*
+-    Need to get valid Twitter API-key, which involves contacting Twitter. 
